@@ -1,0 +1,8 @@
+.env
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+__pycache__/
+*.user
+*.bundle
